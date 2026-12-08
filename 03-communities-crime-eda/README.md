@@ -71,8 +71,6 @@ git clone https://github.com/FrancoCurcho/Data-Science---Machine-Learning--.git
 cd Data-Science---Machine-Learning--/03-communities-crime-eda
 ```
 
-> If you have not renamed the original `Tp3` directory yet, use `cd Data-Science---Machine-Learning--/Tp3` instead.
-
 Create a virtual environment and install the main analysis packages:
 
 ```bash
