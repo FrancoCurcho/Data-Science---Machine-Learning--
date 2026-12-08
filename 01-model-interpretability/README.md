@@ -69,7 +69,7 @@ The corrected model placed greater importance on variables such as employee resi
 From the repository root:
 
 ```bash
-cd TP1
+cd 01-model-interpretability
 python -m venv .venv
 ```
 
