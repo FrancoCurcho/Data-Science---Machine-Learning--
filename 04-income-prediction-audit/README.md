@@ -32,7 +32,7 @@ This academic project compares standard linear regression with a log-transformed
 
 *All amounts refer to units used in the supplied dataset; they are not presented as USD. These are notebook-reported results, not independent reruns.*
 
-![Comparison of held-out test MAE](./assets/tp4_test_mae.png)
+![Comparison of held-out test MAE](./tp4_test_mae.png)
 
 **Interpretation:** The selected model reduces average absolute error relative to the baseline but has limited explanatory power (R² = 0.181) and tends to underpredict, particularly for higher incomes. Better MAE does **not** mean universally better performance.
 
@@ -107,8 +107,7 @@ This study demonstrates transferable capabilities relevant to freelance data-sci
 ├── README.md
 ├── Actividad_4_Ingresos_Leakage_Sesgos.ipynb
 ├── census_income.xlsx
-└── assets/
-    └── tp4_test_mae.png
+└── tp4_test_mae.png
 ```
 
 ## Run Locally
@@ -119,8 +118,6 @@ Clone the repository:
 git clone https://github.com/FrancoCurcho/Data-Science---Machine-Learning--.git
 cd Data-Science---Machine-Learning--/04-income-prediction-audit
 ```
-
-If the directory is still named `TP4`, use `cd Data-Science---Machine-Learning--/TP4` instead.
 
 Create a Python environment and install the main dependencies:
 
