@@ -65,7 +65,7 @@ These methods can be used to design data-quality reports, compare new batches ag
 ## Repository files
 
 ```text
-02-data-quality-monitoring/  # rename TP2 to this, if desired
+02-data-quality-monitoring/
 ├── README.md
 ├── Actividad_2_Calidad_Drift_Anomalias.ipynb
 ├── ds_salaries.csv
@@ -75,11 +75,11 @@ These methods can be used to design data-quality reports, compare new batches ag
 
 ## Running the analysis
 
-Clone the parent repository (replace the directory path below with `TP2` until you rename it):
+Clone the parent repository:
 
 ```bash
 git clone https://github.com/FrancoCurcho/Data-Science---Machine-Learning--.git
-cd Data-Science---Machine-Learning--/TP2
+cd Data-Science---Machine-Learning--/02-data-quality-monitoring
 python -m venv .venv
 source .venv/bin/activate   # Windows PowerShell: .venv\Scripts\Activate.ps1
 python -m pip install pandas numpy matplotlib scikit-learn jupyter
