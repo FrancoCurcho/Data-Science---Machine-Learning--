@@ -1,24 +1,17 @@
-# Data Science & Machine Learning | Project Portfolio
+# Applied Data Science & Machine Learning
 
-**Python · Data Analysis · Predictive Modeling · Machine Learning · Data Quality**
+**Franco Curcho · Biomedical Engineer · Graduate studies in Artificial Intelligence, University of Buenos Aires (UBA)**
 
-I'm **Franco Curcho**, a Biomedical Engineer pursuing advanced studies in **Artificial Intelligence at the University of Buenos Aires (UBA)**. I develop data-driven solutions with Python, combining engineering problem-solving with sound statistical evaluation and clear communication.
+Four Python case studies on a practical question: **can you trust the data and the reported model performance?** Start with the income study for an end-to-end evaluation or the salary audit for a short example of how to diagnose target leakage.
 
-This portfolio brings together hands-on academic projects in data analysis, machine learning, explainable AI, and data quality. Each project focuses on the **problem, approach, results, and limitations**—not just the code.
-
-> **Open to freelance collaborations:** Python data processing, exploratory analysis, repeatable data workflows, predictive modeling, and model auditing.
-
-## How I Can Help
-
-| Service | Example deliverables |
+| Start here | What you'll find |
 | --- | --- |
-| **Data cleaning & analysis** | Cleaned CSV/Excel files, validation checks, visualizations, and analytical summaries |
-| **Python data workflows** | Reusable data transformation, validation, and reporting scripts |
-| **Machine learning** | Classification/regression experiments, baselines, model comparisons, and evaluation reports |
-| **Data quality & monitoring** | Missing-value checks, distribution-shift analysis, anomaly investigation |
-| **Model auditing** | Data leakage detection, explainability, and subgroup performance analysis |
+| [Income prediction and model audit](./04-income-prediction-audit/README.md) | Group-aware validation, an **18.45% lower held-out MAE** than a median baseline, and an analysis of where errors remained high. |
+| [Salary model leakage audit](./01-model-interpretability/README.md) | SHAP and permutation importance helped uncover target leakage. Held-out R² fell from **0.948 to 0.368** once the leaked inputs were removed. |
+| [Data quality and distribution shift](./02-data-quality-monitoring/README.md) | PSI and duplicate-sensitivity checks, plus a comparison of two anomaly detectors that agreed on just **36** flagged records. |
+| [Exploratory analysis](./03-communities-crime-eda/README.md) | Data profiling and visualization for a historical dataset, with explicit limits on causal interpretation. |
 
-These are areas I can work in; the projects below are **academic work, not past client engagements**.
+The case studies are academic. Results are from the documented experiments, not production benchmarks. The notebooks are available in Spanish; the case summaries are in English.
 
 ## Featured Projects
 
@@ -165,19 +158,8 @@ Open each notebook from its own project folder so its relative data paths can re
 
 **Reproducibility note:** Package versions have not yet been pinned, and a complete clean-environment execution test has not been performed. Individual notebooks may need environment-specific adjustments; inspect their initial cells for data-path and package assumptions.
 
-## About the Results
+## More work
 
-These projects were developed in an **academic learning context**. Reported metrics describe the specific datasets and experimental configurations in the notebooks; they are not guarantees of performance on new datasets.
+For deep learning and NLP, see my [English-to-Spanish translation and recurrent modeling projects](https://github.com/FrancoCurcho/Procesamiento-Natural-de-Lenguaje). I’m open to full-time roles and project-based collaborations in data, machine learning, and applied AI.
 
-I prioritize clear assumptions, reliable validation, readable code, and honest interpretation of results.
-
-## Let's Collaborate
-
-I am interested in freelance projects and collaborations involving Python data processing, exploratory data analysis, workflow automation, predictive modeling, and machine-learning evaluation.
-
-**GitHub:** [FrancoCurcho](https://github.com/FrancoCurcho)
-
----
-
-*Reliable analysis starts with trustworthy data, clear assumptions, and measurable results.*
-
+[GitHub profile](https://github.com/FrancoCurcho)
